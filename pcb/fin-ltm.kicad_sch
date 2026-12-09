@@ -8946,6 +8946,16 @@
 		)
 		(uuid "198f77eb-3608-4283-95f1-48b7827e0578")
 	)
+	(text "R12 can be omitted"
+		(exclude_from_sim no)
+		(at 170.942 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1f37460c-db0c-46c9-af59-8d427dffbcf6")
+	)
 	(text "Allows MCU to shut off power to 5V rail (leds)"
 		(exclude_from_sim no)
 		(at 93.98 96.266 0)
@@ -9706,7 +9716,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 48.26) (xy 64.77 53.34)
+			(xy 64.77 48.26) (xy 64.77 57.15)
 		)
 		(stroke
 			(width 0)
@@ -9896,7 +9906,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 50.8) (xy 57.15 53.34)
+			(xy 57.15 50.8) (xy 57.15 57.15)
 		)
 		(stroke
 			(width 0)
@@ -11848,7 +11858,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 64.77 60.96 0)
+		(at 64.77 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11859,7 +11869,7 @@
 		(fields_autoplaced yes)
 		(uuid "168c7da8-0237-4293-b50f-eb6efd4d5d7f")
 		(property "Reference" "#PWR027"
-			(at 64.77 67.31 0)
+			(at 64.77 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11870,7 +11880,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 64.77 66.04 0)
+			(at 64.77 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11880,7 +11890,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 60.96 0)
+			(at 64.77 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11891,7 +11901,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 60.96 0)
+			(at 64.77 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11902,7 +11912,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 64.77 60.96 0)
+			(at 64.77 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21552,7 +21562,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0402,5.1kΩ")
-		(at 64.77 57.15 0)
+		(at 64.77 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21563,7 +21573,7 @@
 		(fields_autoplaced yes)
 		(uuid "84461dda-f230-40f7-bb9b-94c040fd3c8c")
 		(property "Reference" "R7"
-			(at 67.31 57.1499 0)
+			(at 67.31 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21574,7 +21584,7 @@
 			)
 		)
 		(property "Value" "5.1kΩ"
-			(at 64.77 57.15 90)
+			(at 64.77 60.96 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -21584,7 +21594,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0402"
-			(at 62.992 57.15 90)
+			(at 62.992 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21595,7 +21605,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF5101TCE_C25905.pdf"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21606,7 +21616,7 @@
 			)
 		)
 		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/°C ±1% 5.1kΩ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21617,7 +21627,7 @@
 			)
 		)
 		(property "LCSC" "C25905"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21628,7 +21638,7 @@
 			)
 		)
 		(property "Stock" "3534773"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21639,7 +21649,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21650,7 +21660,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21661,7 +21671,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21672,7 +21682,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21683,7 +21693,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21694,7 +21704,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21705,7 +21715,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21716,7 +21726,7 @@
 			)
 		)
 		(property "Part" "0402WGF5101TCE"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21727,7 +21737,7 @@
 			)
 		)
 		(property "Resistance" "5.1kΩ"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21738,7 +21748,7 @@
 			)
 		)
 		(property "Power(Watts)" "62.5mW"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21749,7 +21759,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21760,7 +21770,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "50V"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21771,7 +21781,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21782,7 +21792,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21793,7 +21803,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 64.77 57.15 0)
+			(at 64.77 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22290,7 +22300,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 57.15 60.96 0)
+		(at 57.15 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22301,7 +22311,7 @@
 		(fields_autoplaced yes)
 		(uuid "8d64eea3-8406-4446-b75d-42dedf06cc20")
 		(property "Reference" "#PWR026"
-			(at 57.15 67.31 0)
+			(at 57.15 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22312,7 +22322,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 57.15 66.04 0)
+			(at 57.15 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22322,7 +22332,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 57.15 60.96 0)
+			(at 57.15 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22333,7 +22343,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 60.96 0)
+			(at 57.15 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22344,7 +22354,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 57.15 60.96 0)
+			(at 57.15 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25867,7 +25877,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Resistors:0402,5.1kΩ")
-		(at 57.15 57.15 180)
+		(at 57.15 60.96 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25878,7 +25888,7 @@
 		(fields_autoplaced yes)
 		(uuid "cd599cd8-d56f-4818-bd5e-d7a5f4bea1d7")
 		(property "Reference" "R6"
-			(at 59.69 57.1499 0)
+			(at 59.69 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25889,7 +25899,7 @@
 			)
 		)
 		(property "Value" "5.1kΩ"
-			(at 57.15 57.15 90)
+			(at 57.15 60.96 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -25899,7 +25909,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:R_0402"
-			(at 58.928 57.15 90)
+			(at 58.928 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25910,7 +25920,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF5101TCE_C25905.pdf"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25921,7 +25931,7 @@
 			)
 		)
 		(property "Description" "62.5mW Thick Film Resistors 50V ±100ppm/°C ±1% 5.1kΩ 0402 Chip Resistor - Surface Mount ROHS"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25932,7 +25942,7 @@
 			)
 		)
 		(property "LCSC" "C25905"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25943,7 +25953,7 @@
 			)
 		)
 		(property "Stock" "3534773"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25954,7 +25964,7 @@
 			)
 		)
 		(property "Price" "0.004USD"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25965,7 +25975,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25976,7 +25986,7 @@
 			)
 		)
 		(property "Minimum Qty" "20"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25987,7 +25997,7 @@
 			)
 		)
 		(property "Attrition Qty" "10"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25998,7 +26008,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26009,7 +26019,7 @@
 			)
 		)
 		(property "Category" "Resistors,Chip Resistor - Surface Mount"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26020,7 +26030,7 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26031,7 +26041,7 @@
 			)
 		)
 		(property "Part" "0402WGF5101TCE"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26042,7 +26052,7 @@
 			)
 		)
 		(property "Resistance" "5.1kΩ"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26053,7 +26063,7 @@
 			)
 		)
 		(property "Power(Watts)" "62.5mW"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26064,7 +26074,7 @@
 			)
 		)
 		(property "Type" "Thick Film Resistors"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26075,7 +26085,7 @@
 			)
 		)
 		(property "Overload Voltage (Max)" "50V"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26086,7 +26096,7 @@
 			)
 		)
 		(property "Operating Temperature Range" "-55°C~+155°C"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26097,7 +26107,7 @@
 			)
 		)
 		(property "Tolerance" "±1%"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26108,7 +26118,7 @@
 			)
 		)
 		(property "Temperature Coefficient" "±100ppm/°C"
-			(at 57.15 57.15 0)
+			(at 57.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

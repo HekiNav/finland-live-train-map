@@ -824,6 +824,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "NOTE! Place these caps evenly along LED lines.\n\nCap voltage 6.3V is not optimal, but 10V caps are 0603 \n0603 Not suitable due to cluttering board front side \nas they would be larger than the leds"
+		(exclude_from_sim no)
+		(at 28.194 832.612 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "42714a85-e206-4b1e-9f02-293cd34e2a1a")
+	)
 	(no_connect
 		(at 232.41 758.19)
 		(uuid "e1190b32-d56c-4a77-8a44-87f7db8c3bd9")
