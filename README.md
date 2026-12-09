@@ -14,6 +14,7 @@ NOTE! All software has been moved to [another repo (HekiNav/ltm-firmware)](https
 
 ### [`/pcb`](./pcb/README.md)
 Contains KiCad design files
+
 View interactive PCB design in [KiCanvas](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2FHekinav%2FFinland-Live-Train-Map%2Ftree%2Fmain%2Fpcb)
 
 ### [`/design`](./design/README.md)
